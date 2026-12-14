@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com; frame-src https://www.youtube.com; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>MPVERZE MUSIC · Manoj Pittala</title>
+<meta name="description" content="Explore cinematic soundtracks by Manoj Pittala. Listen to MPVERZE MUSIC and watch the latest videos on YouTube.">
+<meta property="og:title" content="MPVERZE MUSIC · Manoj Pittala">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Original soundtracks from MPVerze Studios.">
+<meta property="og:image" content="[[SOCIAL_IMAGE]]">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tri-vu.css">
+</head>
+<body>
+<main>
+<section class="hero">
+<img alt="MPVerze Studios with stacked keyboards and a mixing desk in neon light" src="assets/studio.webp" fetchpriority="high">
+<div class="wordmark">
+<h1>MPVERZE</h1>
+<div>MUSIC</div>
+</div>
+</section>
+<section class="intro wrap">
+<div class="rack" aria-hidden="true">
+<div class="keyboard">
+<i>
+</i>
+<div class="keys">
+</div>
+</div>
+<div class="keyboard">
+<i>
+</i>
+<div class="keys">
+</div>
+</div>
+<div class="keyboard">
+<i>
+</i>
+<div class="keys">
+</div>
+</div>
+</div>
+<div>
+<h2>Create your sound.<br>
+<em>Own your world.</em>
+</h2>
+<p>Focus. Mix. Master. Repeat. Listen to fresh tracks from MPVerze Studios or watch the videos on YouTube.</p>
+<div class="buttons">
+<a href="https://youtube.com/@manojp_10?si=c1mECBpdnbYjDg_L" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+<a href="https://suno.com/@mpversemusic?page=songs" target="_blank" rel="noopener noreferrer">Suno</a>
+</div>
+</div>
+</section>
+<div class="strip">MIXING <span>|</span> MASTERING <span>|</span> PRECISION · BALANCE · IMPACT</div>
+<section id="deck" class="wrap" hidden aria-label="Vinyl record player">
+<div class="vinyl-controls">
+<div class="turntable">
+<div class="record">
+</div>
+<div class="arm" aria-hidden="true">
+</div>
+</div>
+<label for="needle">Vinyl needle position</label>
+<input id="needle" type="range" min="0" max="1" value="0">
+<div class="needle-ends" aria-hidden="true">
+<span>First track</span>
+<span>End</span>
+</div>
+</div>
+<div>
+<h2>Listening room</h2>
+<output aria-live="polite">
+</output>
+<div class="transport">
+<button id="previous">Previous</button>
+<button id="rewind">Rewind</button>
+<button id="toggle">Play</button>
+<button id="next">Next</button>
+<span id="position">
+</span>
+</div>
+<div class="screen">
+<div id="movie">
+</div>
+</div>
+<p id="status" role="status">
+</p>
+<a id="external" target="_blank" rel="noopener noreferrer">Open track on YouTube</a>
+</div>
+<div class="tri-panel">
+<div class="tri-brand">MPVERSE MUSIC <span>Analog Tri-VU</span>
+</div>
+<div id="tri-meters">
+</div>
+<details>
+<summary>Amplifier settings</summary>
+<label>Amplifier rating per channel (W) <input type="number" id="tri-rating" value="100" min="1" max="5000">
+</label>
+<p>Watts are estimated at full amplifier gain. Red on the bass scale indicates high level. Clip indicates repeated full-scale samples.</p>
+</details>
+<div class="tri-foot">
+<span id="tri-status" role="status">Audio levels unavailable for this track.</span>
+<span id="tri-clip">● Clip</span>
+</div>
+</div>
+</section>
+<nav class="playlist-nav" aria-label="Playlists">
+<a href="#vinyl">Vinyl Inspired Mixes</a>
+<a href="#originals">Original Soundtracks</a>
+<a href="#mashups">Mashups</a>
+<a href="#suno">View More</a>
+</nav>
+[[SHELF_vinyl]][[SHELF_originals]][[SHELF_mashups]]
+<section id="suno" class="wrap suno-catalogue">
+<h2>
+<a href="https://suno.com/@mpversemusic?page=songs">
+<span class="disc" aria-hidden="true">
+</span>View More</a>
+</h2>
+</section>
+</main>
+<footer>© 2026 MPVerze Music · Manoj Pittala</footer>
+<aside id="release" aria-label="Latest YouTube release" hidden>
+<strong>New on YouTube</strong>
+<a id="release-link">
+</a>
+<button type="button" aria-label="Dismiss release announcement">×</button>
+</aside>
+<script src="player.js" defer>
+</script>
+<script src="release.js" defer>
+</script>
+<script src="tri-vu.js" defer>
+</script>
+</body>
+</html>
